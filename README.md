@@ -1,6 +1,6 @@
 # Flood-map choice changes verification priorities and simulated relief allocations near Liulan Reservoir, China
 
-[Data sources and access](docs/DATA_SOURCES.md) · [Reproduction guide](docs/REPRODUCTION.md) · [Example outputs](examples/) · [中文说明](docs/README.zh-CN.md)
+[Release v1.0.0](https://github.com/wxy11117/FloodMapChoice-ChangesVerificationPriorities-AndSimulatedReliefAllocations-NearLiulanReservoir-China/releases/tag/v1.0.0) · [MIT for code](LICENSE) · [Data sources and access](docs/DATA_SOURCES.md) · [Reproduction guide](docs/REPRODUCTION.md) · [Example outputs](examples/) · [中文说明](docs/README.zh-CN.md)
 
 How much can the choice of a flood classifier change a relief plan when the satellite image, supply and road scenarios stay the same? This repository compares a gated U-Net and a matched random forest near Liulan Reservoir in Hengzhou, Guangxi, China. It includes the analysis code, five fitted models, public geospatial layers and derived results.
 
@@ -15,7 +15,7 @@ On the 15:01 radar acquisition of 7 July 2026, switching to the forest raised th
 The public checkout reproduces **all three tables and three figures** from tile-level estimates, classification masks and exposure data. No application for satellite imagery is needed for this workflow.
 
 ```bash
-git clone https://github.com/wxy11117/FloodMapChoice-ChangesVerificationPriorities-AndSimulatedReliefAllocations-NearLiulanReservoir-China.git liulan
+git clone --branch v1.0.0 --depth 1 https://github.com/wxy11117/FloodMapChoice-ChangesVerificationPriorities-AndSimulatedReliefAllocations-NearLiulanReservoir-China.git liulan
 cd liulan
 python reproduce.py verify
 python -m pip install -r requirements.txt
@@ -51,3 +51,9 @@ Two comparisons use different information. Replacing the classifier on the same 
 | [ESA WorldCover 2021 v200](https://doi.org/10.5281/zenodo.7254221) | Western land-cover window | [CC BY 4.0](https://esa-worldcover.org/en/data-access). |
 
 **Original radar images and benchmark triplets are excluded.** To rerun image inference or training, first see [product identifiers, applications, attribution and licenses](docs/DATA_SOURCES.md). Then use the [local import and rebuilding instructions](docs/REPRODUCTION.md#restore-the-inputs). The study's demand assumptions, road capacities and supply levels are documented in the [simulation protocol](data/decision/protocol.json).
+
+## License and reuse
+
+The [MIT License](LICENSE) applies only to the original Python source code in [floodstudy/](floodstudy/), [reproduce.py](reproduce.py) and [restore_inputs.py](restore_inputs.py). Retain the copyright and permission notices when redistributing the code.
+
+The code license excludes datasets, derived tables, figures, model weights and documentation. For source-specific terms and attribution, see [Data sources and access](docs/DATA_SOURCES.md). The [reference dataset notice](docs/reference-license.txt) applies to the upstream archive described there. Third-party software retains its own licenses.

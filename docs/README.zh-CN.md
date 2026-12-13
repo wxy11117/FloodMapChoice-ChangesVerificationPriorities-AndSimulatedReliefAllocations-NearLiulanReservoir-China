@@ -1,6 +1,6 @@
 # 六蓝水库洪水制图、核查优先级与模拟物资分配
 
-[英文首页](../README.md) · [逐项数据来源与申请入口](DATA_SOURCES.md) · [完整运行说明](REPRODUCTION.md) · [示例结果](../examples/)
+[英文首页](../README.md) · [固定版本 v1.0.0](https://github.com/wxy11117/FloodMapChoice-ChangesVerificationPriorities-AndSimulatedReliefAllocations-NearLiulanReservoir-China/releases/tag/v1.0.0) · [逐项数据来源与申请入口](DATA_SOURCES.md) · [完整运行说明](REPRODUCTION.md) · [示例结果](../examples/)
 
 本研究固定同一景卫星观测，比较门控 U-Net 与匹配随机森林给出的候选新增淹没范围，分析模型选择怎样影响现场核查优先级和九区物资配额。研究区位于广西横州市六蓝水库近区。所有物资分配均为情景模拟。
 
@@ -36,3 +36,9 @@ python reproduce.py all
 - 单独使用后来发布的参考图更新需求，全天和锁定首批两种情景分别有 33 包和 31 包改向。这组结果属于事后模拟。
 
 已取得源数据的读者可按[导入说明](REPRODUCTION.md#restore-the-inputs)运行 `restore_inputs.py`，再用 `scenes` 或 `rebuild` 重算。各数据集的署名、使用条款和处理过程见[数据说明](DATA_SOURCES.md)。
+
+## 代码许可与数据使用
+
+[MIT 许可证](../LICENSE)仅适用于本项目自编的 Python 源码，包括 [floodstudy/](../floodstudy/) 目录中的 Python 文件、[reproduce.py](../reproduce.py) 和 [restore_inputs.py](../restore_inputs.py)。再分发代码时请保留版权和许可声明。
+
+数据集、派生结果表、图件、模型权重和文档均不在本次 MIT 授权范围内。各来源的使用条件及署名要求见[数据来源说明](DATA_SOURCES.md)。第三方软件沿用各自的许可证。

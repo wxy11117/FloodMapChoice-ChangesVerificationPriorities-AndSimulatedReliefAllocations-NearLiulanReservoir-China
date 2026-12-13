@@ -4,6 +4,10 @@
 
 The study covers Liulan Reservoir in Hengzhou, Guangxi, China. The analysis window extends from 109.22° to 109.30° E and 22.88° to 22.99° N. Times are local (UTC+8) unless marked UTC. Dates below distinguish sensor acquisition, model epoch and public release.
 
+## Scope of the software license
+
+The [repository MIT License](../LICENSE) covers the authors' original Python code only. It does not grant rights to datasets, derived results, figures, model weights or documentation. Follow the individual provider terms below. The repository grants no additional reuse license for materials without a separate license statement.
+
 ## Files you need to obtain separately
 
 Only the two benchmark packages and the three original radar channels are external inputs to the full workflow. **Neither the original radar measurements nor cropped radar scenes are distributed here.** The classifiers' categorical predictions and grid-level statistics are included. All three tables and figures can be regenerated without requesting access.
