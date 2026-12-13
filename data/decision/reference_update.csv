@@ -1,0 +1,10 @@
+zone_id,initial_quota,updated_quota,committed,limited_quota
+NW,1,7,1,7
+N,11,17,8,17
+NE,15,12,11,12
+W,6,5,5,5
+C,7,23,5,22
+E,24,29,18,28
+SW,7,7,5,7
+S,50,39,38,38
+SE,60,42,45,45

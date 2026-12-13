@@ -1,0 +1,46 @@
+{
+  "benchmark": {
+    "mae_reduction_pct": {
+      "east50": 7.4221314857341625,
+      "west534": 15.36253054660891
+    },
+    "western_aggregate_overestimate_pct": 94.43797313047907,
+    "western_tree_and_cropland_share_pct": 87.9387457286806,
+    "western_tiles_improved": 416,
+    "selected_thresholds": {
+      "ensemble": 0.65,
+      "net": 0.56,
+      "rf": 0.78
+    },
+    "lower_forest_mae_at_60pct": 6,
+    "narrower_network_intervals_at_60pct": 5,
+    "repeated_overestimation_tile_ids": [
+      1385,
+      1434,
+      1435,
+      1436
+    ]
+  },
+  "maps": {
+    "paired_9m_pixels": 724449,
+    "common_30m_cells": 61639,
+    "southern_blocks_darker_in_both": 36
+  },
+  "decisions": {
+    "eligible_cells": 73,
+    "southern_eligible": 36,
+    "southern_raised": 29,
+    "stock": 181,
+    "committed": 136,
+    "reserve": 45,
+    "central_demand_gated": 302,
+    "central_demand_forest": 2051,
+    "central_demand_population_rate": 19,
+    "central_demand_observed_only": 11,
+    "baseline_extrapolated_share_pct": 96.47182614221806,
+    "classifier_switch_full": 51,
+    "classifier_switch_locked": 25,
+    "later_reference_full": 33,
+    "later_reference_locked": 31
+  }
+}

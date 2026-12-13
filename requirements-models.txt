@@ -1,0 +1,3 @@
+# Additional dependency for image inference and training.
+-r requirements.txt
+torch==2.5.1

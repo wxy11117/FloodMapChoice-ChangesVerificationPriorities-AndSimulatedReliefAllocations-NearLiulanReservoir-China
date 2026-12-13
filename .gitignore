@@ -1,0 +1,46 @@
+# Locally supplied observations never belong in the public tree.
+/data/inputs/benchmark/
+/data/inputs/scenes/*
+!/data/inputs/scenes/optical/
+/private/
+/local_inputs/
+*.[tT][iI][fF]
+*.[tT][iI][fF][fF]
+# Only the reviewed public rasters may be added.
+!/data/inputs/exposure/built_surface.tif
+!/data/inputs/exposure/population.tif
+!/data/inputs/exposure/western_landcover.tif
+!/data/inputs/scenes/optical/B02.tif
+!/data/inputs/scenes/optical/B03.tif
+!/data/inputs/scenes/optical/B04.tif
+!/data/inputs/scenes/optical/B08.tif
+!/data/inputs/scenes/optical/SCL.tif
+!/data/spatial/candidate_airsat_net.tif
+!/data/spatial/candidate_airsat_rf.tif
+!/data/spatial/candidate_gf3b_net.tif
+!/data/spatial/candidate_gf3b_rf.tif
+!/data/spatial/comparison_30m.tif
+!/data/spatial/evening_reference.tif
+!/data/spatial/observation_masks.tif
+*.zip
+*.tar
+*.tar.gz
+*.7z
+*.rar
+*.aux.xml
+*.ovr
+# Local results and environment
+/results/
+/.venv/
+/venv/
+/.env*
+__pycache__/
+*.py[cod]
+*.npz
+*.tmp
+*.log
+.ipynb_checkpoints/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

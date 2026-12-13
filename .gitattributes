@@ -1,0 +1,13 @@
+* -text
+*.py text eol=lf
+*.md text eol=lf
+*.sha256 text eol=lf
+*.tif binary
+*.gpkg binary
+*.joblib binary
+*.pt binary
+*.png binary
+*.csv whitespace=cr-at-eol
+*.json whitespace=cr-at-eol
+*.geojson whitespace=cr-at-eol
+*.txt whitespace=cr-at-eol
